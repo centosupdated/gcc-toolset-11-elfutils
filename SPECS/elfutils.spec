@@ -5,7 +5,7 @@
 
 Name: %{?scl_prefix}elfutils
 Version: 0.185
-%global baserelease 4
+%global baserelease 5
 Release: %{baserelease}%{?dist}
 URL: http://elfutils.org/
 %global source_url ftp://sourceware.org/pub/elfutils/%{version}/
@@ -439,6 +439,9 @@ fi
 %{_mandir}/man8/debuginfod.8*
 
 %changelog
+* Thu Sep 30 2021 Mark Wielaard <mjw@redhat.com> - 0.185-5
+- Rebuilt for #2000942
+
 * Fri Sep  3 2021 Mark Wielaard <mjw@redhat.com> - 0.185-4
 - Also use __requires_exclude_from for libdw.pc
 
